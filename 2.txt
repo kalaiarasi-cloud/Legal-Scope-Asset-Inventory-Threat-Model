@@ -1,1 +1,0 @@
-CONNECTED: -- Now chatting with Hal Pline --<br/>System: --- Disconnected ---<br/>CONNECTED: -- Now chatting with Hal Pline --<br/>You: Test message 1<br/>Hal Pline: Sometimes I wonder how you're still married<br/>System: --- Disconnected ---
